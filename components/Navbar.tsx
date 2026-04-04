@@ -1,12 +1,8 @@
 "use client";
 
-"use client";
-
-import { useState } from "react";
+import Link from "next/link";
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false);
-
   return (
     <nav
       style={{
@@ -30,8 +26,7 @@ export default function Navbar() {
           justifyContent: "space-between",
         }}
       >
-        {/* Logo */}
-        <a href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "10px" }}>
+        <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "10px" }}>
           <div
             style={{
               width: "32px",
@@ -63,9 +58,8 @@ export default function Navbar() {
           >
             BETA
           </span>
-        </a>
+        </Link>
 
-        {/* Nav Links */}
         <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
           <a
             href="#tools"
