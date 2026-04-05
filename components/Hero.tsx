@@ -4,7 +4,7 @@ export default function Hero() {
       className="grid-bg"
       style={{
         position: "relative",
-        padding: "100px 24px 80px",
+        padding: "60px 16px 50px",
         textAlign: "center",
         overflow: "hidden",
       }}
@@ -13,11 +13,11 @@ export default function Hero() {
       <div
         style={{
           position: "absolute",
-          top: "-100px",
+          top: "-50px",
           left: "50%",
           transform: "translateX(-50%)",
-          width: "600px",
-          height: "600px",
+          width: "300px",
+          height: "300px",
           borderRadius: "50%",
           background:
             "radial-gradient(circle, rgba(255,61,0,0.12) 0%, rgba(108,99,255,0.06) 50%, transparent 70%)",
@@ -27,10 +27,10 @@ export default function Hero() {
       <div
         style={{
           position: "absolute",
-          bottom: "-50px",
-          right: "-100px",
-          width: "400px",
-          height: "400px",
+          bottom: "-30px",
+          right: "-50px",
+          width: "200px",
+          height: "200px",
           borderRadius: "50%",
           background:
             "radial-gradient(circle, rgba(0,200,150,0.08) 0%, transparent 70%)",
@@ -48,9 +48,9 @@ export default function Hero() {
             background: "rgba(255,255,255,0.04)",
             border: "1px solid rgba(255,255,255,0.08)",
             borderRadius: "100px",
-            padding: "6px 16px",
-            marginBottom: "32px",
-            fontSize: "13px",
+            padding: "6px 14px",
+            marginBottom: "24px",
+            fontSize: "12px",
             color: "rgba(240,240,248,0.7)",
           }}
         >
@@ -64,16 +64,16 @@ export default function Hero() {
               background: "#00C896",
             }}
           />
-          Updated weekly · 200+ tools curated
+          Updated weekly · 200+ tools
         </div>
 
         {/* Headline */}
         <h1
           className="font-display"
           style={{
-            fontSize: "clamp(56px, 10vw, 96px)",
-            lineHeight: 0.95,
-            marginBottom: "24px",
+            fontSize: "clamp(32px, 8vw, 72px)",
+            lineHeight: 1.05,
+            marginBottom: "16px",
             color: "#F0F0F8",
           }}
         >
@@ -92,25 +92,26 @@ export default function Hero() {
 
         <p
           style={{
-            fontSize: "18px",
+            fontSize: "15px",
             color: "rgba(240,240,248,0.55)",
-            maxWidth: "520px",
-            margin: "0 auto 40px",
+            maxWidth: "420px",
+            margin: "0 auto 28px",
             lineHeight: 1.6,
             fontWeight: 400,
+            padding: "0 16px",
           }}
         >
           Curated AI tools for students, developers, writers, and marketers.
-          Free, freemium, and paid — ranked by real usage.
         </p>
 
         {/* CTA Buttons */}
         <div
           style={{
             display: "flex",
-            gap: "12px",
+            gap: "10px",
             justifyContent: "center",
             flexWrap: "wrap",
+            padding: "0 16px",
           }}
         >
           <a
@@ -123,14 +124,14 @@ export default function Hero() {
               color: "#fff",
               textDecoration: "none",
               fontWeight: 600,
-              fontSize: "15px",
-              padding: "13px 28px",
-              borderRadius: "12px",
+              fontSize: "14px",
+              padding: "12px 22px",
+              borderRadius: "10px",
               boxShadow: "0 0 30px rgba(255,61,0,0.35)",
               transition: "all 0.2s",
             }}
           >
-            Browse All Tools →
+            Browse All →
           </a>
           <a
             href="mailto:advertise@aitoolshub.com"
@@ -143,13 +144,13 @@ export default function Hero() {
               border: "1px solid rgba(255,255,255,0.1)",
               textDecoration: "none",
               fontWeight: 500,
-              fontSize: "15px",
-              padding: "13px 28px",
-              borderRadius: "12px",
+              fontSize: "14px",
+              padding: "12px 22px",
+              borderRadius: "10px",
               transition: "all 0.2s",
             }}
           >
-            Submit Your Tool
+            Submit Tool
           </a>
         </div>
 
@@ -157,26 +158,25 @@ export default function Hero() {
         <div
           style={{
             display: "flex",
-            gap: "40px",
+            gap: "20px",
             justifyContent: "center",
-            marginTop: "60px",
+            marginTop: "40px",
             flexWrap: "wrap",
           }}
         >
           {[
-            { n: "200+", label: "Tools Listed" },
+            { n: "200+", label: "Tools" },
             { n: "12", label: "Categories" },
-            { n: "50K+", label: "Monthly Readers" },
-            { n: "Free", label: "Always" },
+            { n: "50K+", label: "Readers" },
           ].map((s) => (
             <div key={s.label} style={{ textAlign: "center" }}>
               <div
                 className="font-display"
-                style={{ fontSize: "32px", color: "#F0F0F8", letterSpacing: "0.02em" }}
+                style={{ fontSize: "24px", color: "#F0F0F8", letterSpacing: "0.02em" }}
               >
                 {s.n}
               </div>
-              <div style={{ fontSize: "12px", color: "rgba(240,240,248,0.4)", marginTop: "2px", textTransform: "uppercase", letterSpacing: "0.08em" }}>
+              <div style={{ fontSize: "11px", color: "rgba(240,240,248,0.4)", marginTop: "2px", textTransform: "uppercase", letterSpacing: "0.08em" }}>
                 {s.label}
               </div>
             </div>

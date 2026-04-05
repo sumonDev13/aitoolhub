@@ -25,29 +25,29 @@ export default function ToolsGrid() {
   const rest = filtered.filter((t) => !t.featured);
 
   return (
-    <section id="tools" style={{ maxWidth: "1280px", margin: "0 auto", padding: "60px 24px" }}>
+    <section id="tools" style={{ maxWidth: "1280px", margin: "0 auto", padding: "40px 16px" }}>
       {/* Section Header */}
-      <div style={{ marginBottom: "40px" }}>
+      <div style={{ marginBottom: "24px" }}>
         <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
-          <div style={{ width: "3px", height: "24px", background: "#FF3D00", borderRadius: "2px" }} />
-          <h2 className="font-display" style={{ fontSize: "36px", color: "#F0F0F8", margin: 0 }}>
+          <div style={{ width: "3px", height: "20px", background: "#FF3D00", borderRadius: "2px" }} />
+          <h2 className="font-display" style={{ fontSize: "24px", color: "#F0F0F8", margin: 0 }}>
             BROWSE AI TOOLS
           </h2>
         </div>
-        <p style={{ color: "rgba(240,240,248,0.45)", fontSize: "15px", margin: "0 0 0 15px" }}>
-          Affiliate links help keep this site free — we only list tools we&apos;d actually use.
+        <p style={{ color: "rgba(240,240,248,0.45)", fontSize: "13px", margin: "0 0 0 15px" }}>
+          Affiliate links help keep this site free.
         </p>
       </div>
 
       {/* Search */}
-      <div style={{ marginBottom: "24px", position: "relative" }}>
+      <div style={{ marginBottom: "16px", position: "relative" }}>
         <span
           style={{
             position: "absolute",
-            left: "16px",
+            left: "14px",
             top: "50%",
             transform: "translateY(-50%)",
-            fontSize: "16px",
+            fontSize: "14px",
             pointerEvents: "none",
           }}
         >
@@ -60,13 +60,13 @@ export default function ToolsGrid() {
           onChange={(e) => setSearchQuery(e.target.value)}
           style={{
             width: "100%",
-            maxWidth: "400px",
+            maxWidth: "320px",
             background: "rgba(17,17,24,0.9)",
             border: "1px solid rgba(255,255,255,0.08)",
-            borderRadius: "12px",
-            padding: "12px 16px 12px 44px",
+            borderRadius: "10px",
+            padding: "10px 14px 10px 38px",
             color: "#F0F0F8",
-            fontSize: "14px",
+            fontSize: "13px",
             outline: "none",
             transition: "border-color 0.2s",
           }}
@@ -79,8 +79,8 @@ export default function ToolsGrid() {
       <div
         style={{
           display: "flex",
-          gap: "8px",
-          marginBottom: "40px",
+          gap: "6px",
+          marginBottom: "24px",
           flexWrap: "wrap",
         }}
       >
@@ -93,15 +93,15 @@ export default function ToolsGrid() {
               style={{
                 display: "flex",
                 alignItems: "center",
-                gap: "6px",
-                padding: "8px 16px",
+                gap: "5px",
+                padding: "6px 12px",
                 borderRadius: "100px",
                 border: isActive
                   ? `1px solid ${cat.color}55`
                   : "1px solid rgba(255,255,255,0.07)",
                 background: isActive ? `${cat.color}18` : "rgba(17,17,24,0.7)",
                 color: isActive ? cat.color : "rgba(240,240,248,0.5)",
-                fontSize: "13px",
+                fontSize: "12px",
                 fontWeight: isActive ? 600 : 400,
                 cursor: "pointer",
                 transition: "all 0.15s",
@@ -123,10 +123,10 @@ export default function ToolsGrid() {
               display: "flex",
               alignItems: "center",
               gap: "8px",
-              marginBottom: "16px",
+              marginBottom: "12px",
             }}
           >
-            <span style={{ fontSize: "12px", fontWeight: 700, color: "rgba(240,240,248,0.4)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
+            <span style={{ fontSize: "11px", fontWeight: 700, color: "rgba(240,240,248,0.4)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
               Featured
             </span>
             <div style={{ flex: 1, height: "1px", background: "rgba(255,255,255,0.06)" }} />
@@ -134,9 +134,9 @@ export default function ToolsGrid() {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))",
-              gap: "16px",
-              marginBottom: "40px",
+              gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
+              gap: "12px",
+              marginBottom: "24px",
             }}
           >
             {featured.map((tool, i) => (
@@ -155,10 +155,10 @@ export default function ToolsGrid() {
                 display: "flex",
                 alignItems: "center",
                 gap: "8px",
-                marginBottom: "16px",
+                marginBottom: "12px",
               }}
             >
-              <span style={{ fontSize: "12px", fontWeight: 700, color: "rgba(240,240,248,0.4)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
+              <span style={{ fontSize: "11px", fontWeight: 700, color: "rgba(240,240,248,0.4)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
                 All Tools
               </span>
               <div style={{ flex: 1, height: "1px", background: "rgba(255,255,255,0.06)" }} />
@@ -167,8 +167,8 @@ export default function ToolsGrid() {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
-              gap: "16px",
+              gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))",
+              gap: "12px",
             }}
           >
             {rest.map((tool, i) => (

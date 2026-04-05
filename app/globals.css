@@ -97,3 +97,18 @@ body::before {
     linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
   background-size: 40px 40px;
 }
+
+@media (max-width: 768px) {
+  .mobile-menu-btn { display: block !important; }
+  .nav-links { display: none !important; }
+  .mobile-menu { display: none !important; }
+  .mobile-menu.open { display: block !important; }
+  
+  .tool-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .featured-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
